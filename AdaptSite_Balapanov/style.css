@@ -1,0 +1,390 @@
+/* Импорт нестандартного шрифта */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Playfair+Display:wght@700&display=swap');
+
+/* ОБНУЛЕНИЕ И БАЗОВЫЕ СТИЛИ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); /* ГРАДИЕНТ на body */
+    color: #333;
+    line-height: 1.6;
+}
+
+.site-wrapper {
+    max-width: 1600px;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0.7); /* ПРОЗРАЧНОСТЬ фона контента */
+    backdrop-filter: blur(5px); /* РАЗМЫТИЕ фона (дополнительно) */
+    box-shadow: 0 0 30px rgba(0,0,0,0.2); /* ТЕНЬ для обертки */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ШАПКА */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background: linear-gradient(90deg, #2c3e50, #3498db); /* ГРАДИЕНТ в шапке */
+    color: white;
+}
+
+.logo h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+}
+
+/* МЕНЮ */
+.nav-menu ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 0;
+    position: relative;
+    transition: color 0.3s ease; /* АНИМАЦИЯ (transition) */
+}
+
+.nav-menu a:hover {
+    color: #f1c40f;
+}
+
+.nav-menu a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #f1c40f;
+    transition: width 0.3s ease; /* АНИМАЦИЯ (transition) */
+}
+
+.nav-menu a:hover::after {
+    width: 100%;
+}
+
+/* КОНТЕНТ */
+.content {
+    flex: 1;
+    padding: 2rem 5%;
+}
+
+/* ГЛАВНАЯ (hero секция) */
+.hero {
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    margin-bottom: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 15px 25px rgba(0,0,0,0.3); /* ТЕНЬ */
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(0,0,0,0.5); /* ПРОЗРАЧНОСТЬ слоя поверх фона */
+}
+
+.hero-text {
+    position: relative;
+    color: white;
+    z-index: 2;
+}
+
+.gradient-text {
+    background: linear-gradient(45deg, #f6d365, #ff5e31); /* ГРАДИЕНТ текста */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-size: 2.5rem;
+}
+
+.hero-text h2 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    background: #ee9b53;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px; /* СКРУГЛЕННЫЕ УГОЛКИ */
+    font-weight: bold;
+    transition: all 0.3s ease; /* АНИМАЦИЯ (transition) */
+    box-shadow: 0 5px 15px rgba(230, 126, 34, 0.4); /* ТЕНЬ */
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #d35400;
+    transform: scale(1.05); /* УВЕЛИЧЕНИЕ (анимация) */
+}
+
+/* БЛОКИ НА ГЛАВНОЙ */
+.section-title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin: 2rem 0;
+    font-family: 'Playfair Display', serif;
+}
+
+.clipped-text {
+    background-image: url('images/hero-bg.jpg'); /* Фоновый рисунок для текста */
+    background-size: cover;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.feature-item {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px; /* СКРУГЛЕННЫЕ УГОЛКИ */
+    text-align: center;
+}
+
+.shadow-box {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1), 0 6px 6px rgba(0,0,0,0.1); /* ТЕНЬ */
+}
+
+.transparent-bg {
+    background: rgba(255, 255, 255, 0.5); /* ПРОЗРАЧНОСТЬ */
+}
+
+/* СТРАНИЦА ТУРОВ */
+.tours-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.tour-card {
+    background: white;
+    border-radius: 15px; /* СКРУГЛЕННЫЕ УГОЛКИ */
+    overflow: hidden;
+    transition: transform 0.3s ease; /* АНИМАЦИЯ */
+}
+
+.tour-card:hover {
+    transform: translateY(-10px); /* АНИМАЦИЯ */
+}
+
+.tour-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.rounded-img {
+    border-radius: 15px 15px 0 0; /* СКРУГЛЕННЫЕ УГОЛКИ */
+}
+
+.tour-info {
+    padding: 1.5rem;
+}
+
+.price {
+    display: block;
+    margin-top: 0.5rem;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #e67e22;
+}
+
+/* СТРАНИЦА СТРАН */
+.countries-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.country-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.country-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* СКРУГЛЕННЫЕ УГОЛКИ (круг) */
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 3px solid #3498db;
+}
+
+/* Анимация поворота задана во встроенном стиле countries.html */
+
+/* СТРАНИЦА О НАС */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 20px; /* СКРУГЛЕННЫЕ УГОЛКИ */
+}
+
+.animated-img {
+    animation: pulse 2s infinite; /* АНИМАЦИЯ (animation) */
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.8; transform: scale(0.98); } /* ПРОЗРАЧНОСТЬ + масштаб */
+    100% { opacity: 1; }
+}
+
+.gradient-bg {
+    background: linear-gradient(135deg, #667eea, #764ba2); /* ГРАДИЕНТ */
+    color: white;
+    padding: 2rem;
+    text-align: center;
+    font-size: 1.3rem;
+}
+
+.rounded-card {
+    border-radius: 25px; /* СКРУГЛЕННЫЕ УГОЛКИ */
+}
+
+/* СТРАНИЦА КОНТАКТОВ */
+.contacts-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: inherit;
+    transition: border-color 0.3s ease;
+}
+
+.animated-btn {
+    animation: bounce 2s infinite; /* АНИМАЦИЯ (animation) */
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+}
+
+/* ФУТЕР */
+.footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+    border-radius: 20px 20px 0 0; /* СКРУГЛЕННЫЕ УГОЛКИ только сверху */
+}
+
+/* АДАПТИВНОСТЬ */
+@media (max-width: 1024px) {
+    /* Планшеты */
+    .site-wrapper {
+        max-width: 100%;
+        margin: 0;
+        border-radius: 0;
+    }
+    
+    .hero h2 {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Телефоны и маленькие планшеты */
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .nav-menu ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+        margin-top: 1rem;
+    }
+    
+    .hero {
+        height: 300px;
+    }
+    
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+    
+    .hero-text {
+        padding: 1rem;
+    }
+    
+    .about-grid,
+    .contacts-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .gradient-text {
+        font-size: 1.8rem;
+    }
+    
+    .logo h1 {
+        font-size: 1.5rem;
+    }
+    
+    .country-img {
+        width: 120px;
+        height: 120px;
+    }
+}

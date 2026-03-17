@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Страны, которые мы предлагаем для путешествий: Франция, Италия, Япония и многие другие.">
+    <meta name="keywords" content="страны, франция, италия, япония, испания, отдых в европе">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <title>Страны</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .country-card .rotate-flag {
+            transition: transform 0.3s ease;
+        }
+        .country-card:hover .rotate-flag {
+            transform: rotate(360deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="site-wrapper">
+        <header class="header">
+            <div class="logo">
+                <h1>Мир Путешествий</h1>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="tours.html">Туры</a></li>
+                    <li><a href="countries.html">Страны</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="content">
+            <h2 class="section-title">Популярные направления</h2>
+            <div class="countries-grid">
+                
+                <div class="country-card shadow-box">
+                    <img src="images/france.jpg" alt="Франция" class="country-img rounded-img rotate-flag">
+                    <h3>Франция</h3>
+                    <p>Романтика Парижа и лавандовые поля Прованса</p>
+                </div>
+                
+                <div class="country-card shadow-box">
+                    <img src="images/italy.jpg" alt="Италия" class="country-img rounded-img rotate-flag">
+                    <h3>Италия</h3>
+                    <p>Колизей, паста, пицца и венецианские каналы</p>
+                </div>
+                
+                <div class="country-card shadow-box">
+                    <img src="images/japan.jpg" alt="Япония" class="country-img rounded-img rotate-flag">
+                    <h3>Япония</h3>
+                    <p>Сакура, небоскребы и древние храмы</p>
+                </div>
+                
+                <div class="country-card shadow-box">
+                    <img src="images/spain.jpg" alt="Испания" class="country-img rounded-img rotate-flag">
+                    <h3>Испания</h3>
+                    <p>Коррида, фламенко и пляжи Коста-Брава</p>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>© 2026 Туристическое агентство "Мир Путешествий" | Все права защищены</p>
+            <p>Следите за нами в соцсетях: 🌟🌟🌟</p>
+        </footer>
+    </div>
+</body>
+</html>

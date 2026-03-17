@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Ключевые слова и описание -->
+    <meta name="description" content="Туристическое агентство 'Мир Путешествий' предлагает лучшие туры по всему миру. Отдых любой сложности, горящие путевки и индивидуальные маршруты.">
+    <meta name="keywords" content="туры, путешествия, отдых, отели, авиабилеты, горящие путевки, экскурсии">
+    
+    <!-- Фавикон -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    
+    <title>Мир Путешествий | Главная</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        .hero h1 {
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.8);
+        }
+    </style>
+</head>
+<body>
+    <div class="site-wrapper">
+        <!-- ШАПКА -->
+        <header class="header">
+            <div class="logo">
+                <h1>Мир Путешествий</h1>
+            </div>
+            <!-- МЕНЮ -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="tours.html">Туры</a></li>
+                    <li><a href="countries.html">Страны</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- КОНТЕНТ -->
+        <main class="content">
+            <section class="hero" style="background-image: url('images/bg.jpg');">
+                <!-- Инлайн CSS (Способ 3) - фон задан прямо здесь -->
+                <div class="hero-text gradient-text"> <!-- Градиентный текст -->
+                    <h2>Открой мир заново</h2>
+                    <p>Лучшие предложения для незабываемого отдыха</p>
+                    <a href="tours.html" class="btn">Выбрать тур</a>
+                </div>
+            </section>
+
+            <section class="features">
+                <h2 class="section-title clipped-text">Почему выбирают нас</h2> <!-- Вырезанный текст -->
+                <div class="features-grid">
+                    <div class="feature-item shadow-box"> <!-- Тень -->
+                        <h3>Надежность</h3>
+                        <p>Работаем с 2005 года, тысячи довольных клиентов.</p>
+                    </div>
+                    <div class="feature-item shadow-box transparent-bg"> <!-- Прозрачность -->
+                        <h3>Индивидуальный подход</h3>
+                        <p>Составим маршрут специально для вас.</p>
+                    </div>
+                    <div class="feature-item shadow-box">
+                        <h3>Лучшие цены</h3>
+                        <p>Прямые контракты с отелями без посредников.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- ФУТЕР -->
+        <footer class="footer">
+            <p>© 2026 Туристическое агентство "Мир Путешествий" | Все права защищены</p>
+            <p>Следите за нами в соцсетях: 🌟🌟🌟</p>
+        </footer>
+    </div>
+</body>
+</html>
